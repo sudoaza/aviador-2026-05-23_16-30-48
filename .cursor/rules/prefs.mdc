@@ -1,0 +1,15 @@
+---
+description: Dev preferences tracking for aviador project
+alwaysApply: true
+---
+## docs/PLAN.md — technical development plan
+
+- Maintain `docs/PLAN.md` up to date with the technical development plan for the project.
+- When a new feature, requirement, or technical decision comes up in conversation or is applied in code, append it to `docs/PLAN.md`.
+- Group entries by topic (e.g., Features, Requirements, Technical Decisions, Sprints). Keep entries short and actionable.
+
+## docs/PREFS.md — living preferences log
+
+- Maintain `docs/PREFS.md` with the development preferences and practices in use on this project.
+- When a new preference, convention, or practice comes up in conversation or is applied in code, append it to `docs/PREFS.md` (don't overwrite existing entries).
+- Group entries by topic (e.g., Git, Python, Dependencies, Debugging, Config). Keep entries short and actionable.
